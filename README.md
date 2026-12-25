@@ -1,0 +1,1 @@
+just run the main.py file and play the game 
